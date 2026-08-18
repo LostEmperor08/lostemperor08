@@ -1,82 +1,38 @@
 # Hey, I'm Samarth 👋
 
-### Information Science Engineering Student @ REVA University
+I'm an **Information Science Engineering student at REVA University** who likes building random things and figuring out how they work.
 
-I'm a curious developer who enjoys **building things, exploring technology, and solving problems**.
+I spend a lot of time coding, trying new technologies, breaking things, fixing them, and occasionally wondering why something worked in the first place. 😄
 
-I like turning ideas into working projects, experimenting with new technologies, and continuously improving how I write and think about software.
+### 👨‍💻 A little about me
 
----
+* 🎓 Currently studying Information Science Engineering
+* 💻 I enjoy building projects and experimenting with ideas
+* 🐍 Mostly comfortable with Python and getting into more languages
+* 🌐 Interested in web development, systems and how things work behind the scenes
+* 🔐 Exploring cybersecurity
+* 📚 Always learning something new
 
-## 👨‍💻 About Me
+### 🌱 Currently learning
 
-* 🎓 Information Science Engineering student
-* 💻 Developer who enjoys building and experimenting
-* 🧠 Interested in understanding how technology works under the hood
-* 🔍 Curious about software, systems, and security
-* 🚀 Always looking for something new to build or learn
+`Data Structures & Algorithms` · `Web Development` · `Linux` · `Networking` · `Cybersecurity`
 
----
+### 🛠️ Things I use
 
-## 💻 What I Do
+`Python` `JavaScript` `TypeScript` `HTML` `CSS` `Next.js` `PostgreSQL` `Git` `Linux`
 
-* 🚀 Build projects and experiment with new ideas
-* 🧩 Explore software, systems, and emerging technologies
-* 🐍 Work with Python and modern web technologies
-* 🔧 Learn by building, breaking, and rebuilding
-* 📚 Continuously expand my technical skills
-
----
-
-## 🔨 Currently Working On
-
-* Building personal projects
-* Strengthening my programming fundamentals
-* Exploring new areas of software engineering
-* Learning through hands-on experimentation
-
----
-
-## 🌱 Currently Exploring
-
-**Software Development · Systems · Web Technologies · Cybersecurity · Open Source**
-
----
-
-## 🛠️ Tech Stack
-
-### Languages
-
-`Python` `JavaScript` `TypeScript` `HTML` `CSS`
-
-### Web & Backend
-
-`Next.js` `Node.js` `APIs` `PostgreSQL`
-
-### Tools & Environment
-
-`Git` `GitHub` `Linux` `VS Code`
-
----
-
-## 📊 GitHub Stats
+### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=LostEmperor08&show_icons=true&hide_border=true&rank_icon=github" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LostEmperor08&layout=compact&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=LostEmperor08&show_icons=true&hide_border=true&rank_icon=github&theme=github_dark" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LostEmperor08&layout=compact&hide_border=true&theme=github_dark" height="165" />
 </p>
 
----
+### 💭 My rule
 
-## 📌 Philosophy
+> Build something. Break something. Figure out why. Repeat.
 
-> **Build things that solve problems.**
-> **Break things to understand them.**
-> **Keep learning.**
-
----
-
-## 🌐 Let's Connect
+### 🌐 Find me here
 
 <p align="left">
   <a href="https://github.com/LostEmperor08">
@@ -87,18 +43,25 @@ I like turning ideas into working projects, experimenting with new technologies,
   </a>
 </p>
 
----
-
-## 🐍 Contribution Activity
+### 🐍 My contributions
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LostEmperor08/LostEmperor08/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LostEmperor08/LostEmperor08/output/github-snake.svg" />
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/LostEmperor08/LostEmperor08/output/github-snake.svg" />
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/LostEmperor08/LostEmperor08/output/github-snake-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/LostEmperor08/LostEmperor08/output/github-snake.svg"
+  />
+  <img
+    src="https://raw.githubusercontent.com/LostEmperor08/LostEmperor08/output/github-snake.svg"
+    alt="GitHub Contribution Snake"
+  />
 </picture>
 
 ---
 
 <p align="center">
-  <i>Thanks for stopping by! 🚀</i>
+  <i>Still figuring things out. 🚀</i>
 </p>

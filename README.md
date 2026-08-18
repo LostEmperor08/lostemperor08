@@ -1,6 +1,6 @@
 # Hey, I'm Samarth 👋
 
-### Information Science Engineering Student 
+### Information Science Engineering Student @ REVA University
 
 I'm a curious developer who enjoys **building things, exploring technology, and solving problems**.
 
@@ -62,8 +62,8 @@ I like turning ideas into working projects, experimenting with new technologies,
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=LostEmperor08&show_icons=true&hide_border=true&rank_icon=github" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LostEmperor08&layout=compact&hide_border=true" height="165">
+  <img src="https://github-readme-stats.vercel.app/api?username=LostEmperor08&show_icons=true&hide_border=true&rank_icon=github" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LostEmperor08&layout=compact&hide_border=true" height="165" />
 </p>
 
 ---
@@ -80,10 +80,10 @@ I like turning ideas into working projects, experimenting with new technologies,
 
 <p align="left">
   <a href="https://github.com/LostEmperor08">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
 
@@ -91,9 +91,11 @@ I like turning ideas into working projects, experimenting with new technologies,
 
 ## 🐍 Contribution Activity
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation">
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LostEmperor08/LostEmperor08/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LostEmperor08/LostEmperor08/output/github-snake.svg" />
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/LostEmperor08/LostEmperor08/output/github-snake.svg" />
+</picture>
 
 ---
 

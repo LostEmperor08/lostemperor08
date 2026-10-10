@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Hey, I'm Samarth 👋</h1>
-  <p><b>Information Science Engineering @ REVA University</b></p>
+  <p><b>Information Science & Engineering Undergrad</b></p>
   <p><i>Building random things, breaking them, fixing them, and figuring out how they work under the hood.</i></p>
 
   <p>
@@ -14,7 +14,7 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 **Undergrad:** Studying Information Science & Engineering at REVA University.
+- 🎓 **Undergrad:** Studying Information Science & Engineering.
 - ⚙️ **Focus:** Backend architectures, full-stack systems, and Linux server environments.
 - 🔐 **Exploring:** Cybersecurity, network protocols, and how things work behind the scenes.
 - 💡 **Philosophy:** *"Build something. Break something. Figure out why. Repeat."*
@@ -46,9 +46,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LostEmperor08/LostEmperor08/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LostEmperor08/LostEmperor08/output/github-snake.svg" />
-    <img src="https://raw.githubusercontent.com/LostEmperor08/LostEmperor08/output/github-snake.svg" alt="GitHub Contribution Snake" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LostEmperor08/LostEmperor08/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LostEmperor08/LostEmperor08/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/LostEmperor08/LostEmperor08/output/github-contribution-grid-snake.svg" />
   </picture>
 </div>
 

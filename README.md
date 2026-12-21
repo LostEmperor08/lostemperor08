@@ -1,59 +1,29 @@
-<div align="center">
-  <h1>Hey, I'm Samarth 👋</h1>
-  <p><b>Information Science & Engineering Undergrad</b></p>
-  <p><i>Building random things, breaking them, fixing them, and figuring out how they work under the hood.</i></p>
+[![Signal Archive: an illustrated field guide to Samarth Patil’s projects](assets/signal-archive.svg)](https://samarthpatil.com/)
 
-  <p>
-    <a href="https://samarthpatil.com"><img src="https://img.shields.io/badge/Website-samarthpatil.com-000000?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
-    <a href="https://github.com/LostEmperor08"><img src="https://img.shields.io/badge/GitHub-LostEmperor08-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-    <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  </p>
-</div>
+# Hi, I’m Samarth Patil
 
----
+I’m an Information Science & Engineering student at REVA University, Bengaluru. I’m learning backend development and cybersecurity by building prototypes and looking closely at what happens under the hood.
 
-### 👨‍💻 About Me
+[**Portfolio**](https://samarthpatil.com/) · [Field notes](https://samarthpatil.com/blog) · [LinkedIn](https://in.linkedin.com/in/samarth-raghuram-patil-835596361) · [Contact](https://samarthpatil.com/contact)
 
-- 🎓 **Undergrad:** Studying Information Science & Engineering.
-- ⚙️ **Focus:** Backend architectures, full-stack systems, and Linux server environments.
-- 🔐 **Exploring:** Cybersecurity, network protocols, and how things work behind the scenes.
-- 💡 **Philosophy:** *"Build something. Break something. Figure out why. Repeat."*
+## Selected work
 
----
+### 01 / DEEPFAKE X
+A hackathon team prototype that surfaces signs of suspicious edits in images, video, audio and PDFs. The goal is to show what the tool flagged, not just hand someone a score.
 
-### 🌱 Currently Exploring
+[Source code](https://github.com/LostEmperor08/xDeepFake) · [Case study](https://samarthpatil.com/projects/deepfake-x)
 
-`Data Structures & Algorithms` · `System Design` · `Linux Internals` · `Networking` · `Cybersecurity`
+### 02 / Chakravyuh SETU
+A Smart India Hackathon team prototype that traces transfers from a reported wallet and shows possible exchange matches for a reviewer to check.
 
----
+[Source code](https://github.com/LostEmperor08/SIH26183) · [Case study](https://samarthpatil.com/projects/chakravyuh-setu)
 
-### 🛠️ Tech Stack & Tools
+### 03 / Signal Archive
+My portfolio, designed like a small exhibition. I use it to document projects and share experiments, including a shortest-path playground where you can watch the search step by step.
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,c,js,ts,react,nextjs,tailwind,bootstrap,fastapi,postgres,git,linux,bash" alt="Tech Stack" />
-</p>
+[Source code](https://github.com/LostEmperor08/DevFolio) · [Try the playground](https://samarthpatil.com/#lab)
 
----
+## On the workbench
 
-### 📊 GitHub Activity & Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=LostEmperor08&show_icons=true&hide_border=true&rank_icon=github&theme=github_dark" height="150" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LostEmperor08&layout=compact&hide_border=true&theme=github_dark" height="150" alt="Top Languages" />
-</div>
-
-<br/>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LostEmperor08/LostEmperor08/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LostEmperor08/LostEmperor08/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/LostEmperor08/LostEmperor08/output/github-contribution-grid-snake.svg" />
-  </picture>
-</div>
-
----
-
-<p align="center">
-  <i>Still figuring things out. 🚀</i>
-</p>
+**Building with:** Python, FastAPI, TypeScript, Next.js and Git.  
+**Learning more about:** C, data structures, Linux and networking.

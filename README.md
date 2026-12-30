@@ -1,27 +1,45 @@
-[![Samarth Patil — REVA University, Bengaluru](assets/portfolio-orbit.svg)](https://samarthpatil.com/)
+<a href="https://samarthpatil.com/"><img src="assets/night-desk.svg" width="100%" alt="Hello, world. I’m Samarth Patil from Bengaluru, India."></a>
 
-I study Information Science and Engineering at REVA University in Bengaluru. I’m exploring **backend development** and **cybersecurity**, especially how software handles incomplete evidence. What should a report say when a check never ran? How much of a transfer can you still trace after it splits across wallets?
+<h2 align="center">नमस्ते 👋 I’m Samarth</h2>
 
-[**Portfolio**](https://samarthpatil.com/) · [Blog](https://samarthpatil.com/blog) · [LinkedIn](https://in.linkedin.com/in/samarth-raghuram-patil-835596361) · [Contact](https://samarthpatil.com/contact)
+<p align="center">I study Information Science and Engineering at <b>REVA University</b>.<br>
+I’m into <b>backend development</b>, <b>cybersecurity</b> and questions that take a little digging.</p>
 
-## Selected work
+<p align="center">
+<a href="https://samarthpatil.com/"><b>↗ Portfolio</b></a>　·　
+<a href="https://in.linkedin.com/in/samarth-raghuram-patil-835596361"><b>LinkedIn</b></a>　·　
+<a href="https://samarthpatil.com/blog"><b>Blog</b></a>　·　
+<a href="https://samarthpatil.com/contact"><b>Say hello</b></a>
+</p>
 
-### [DEEPFAKE X](https://samarthpatil.com/projects/deepfake-x)
+<h2 align="center">✦　Two questions, two hackathons　✦</h2>
 
-Our hackathon team built a common report for images, video, audio and PDFs. The prototype checks uploaded files and exports a JSON report. It marks the assessment as inconclusive because the media detectors are planned for a later version.
+<p align="center">
+<a href="https://samarthpatil.com/projects/deepfake-x"><img width="48%" src="assets/waveform.svg" alt="DEEPFAKE X case study"></a>
+<a href="https://samarthpatil.com/projects/chakravyuh-setu"><img width="48%" src="assets/transfers.svg" alt="Chakravyuh SETU case study"></a>
+</p>
 
-[Source code](https://github.com/LostEmperor08/xDeepFake) · [Case study](https://samarthpatil.com/projects/deepfake-x)
+**01　Can a file get a clean report if the detector never ran?**
 
-### [Chakravyuh SETU](https://samarthpatil.com/projects/chakravyuh-setu)
+That distinction shaped [DEEPFAKE X](https://github.com/LostEmperor08/xDeepFake). Our team built a shared report for images, video, audio and PDFs. The prototype checks uploads and exports JSON. Until the detectors are in place, the verdict stays *inconclusive*.
 
-Our Smart India Hackathon prototype follows transfers from a reported wallet. It tracks how much each branch can account for and shows the evidence behind possible exchange matches.
+**02　What happens when one suspicious transfer splits across ten wallets?**
 
-[Source code](https://github.com/LostEmperor08/SIH26183) · [Case study](https://samarthpatil.com/projects/chakravyuh-setu)
+For Smart India Hackathon, our team built [Chakravyuh SETU](https://github.com/LostEmperor08/SIH26183) to follow each branch, track how much money it can account for and show reviewers the evidence behind possible exchange matches.
 
-## Writing
+<h2 align="center">✦　On my desk　✦</h2>
 
-I write about [technology and cybersecurity](https://samarthpatil.com/blog). In a separate series on [ancient Indian texts](https://samarthpatil.com/blog/ancient-indian-texts), I explore how those texts read alongside modern science. [Start with the timeline](https://samarthpatil.com/blog/ancient-indian-scriptures-timeline).
+<p align="center">
+<img src="https://img.shields.io/badge/Python-553045?style=for-the-badge&amp;logo=python&amp;logoColor=ffb6a8" alt="Python">
+<img src="https://img.shields.io/badge/FastAPI-773a47?style=for-the-badge&amp;logo=fastapi&amp;logoColor=ffb6a8" alt="FastAPI">
+<img src="https://img.shields.io/badge/TypeScript-553045?style=for-the-badge&amp;logo=typescript&amp;logoColor=ffb6a8" alt="TypeScript">
+<img src="https://img.shields.io/badge/Next.js-773a47?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=ffb6a8" alt="Next.js">
+<img src="https://img.shields.io/badge/Git-553045?style=for-the-badge&amp;logo=git&amp;logoColor=ffb6a8" alt="Git">
+</p>
+<p align="center">Currently studying <b>C</b> · <b>Data structures</b> · <b>Linux</b> · <b>Networking</b></p>
 
-## Tools and study
+<h2 align="center">☾　After hours</h2>
 
-I work with Python, FastAPI, TypeScript, Next.js and Git. I’m studying C, data structures, Linux and networking.
+Away from code, I’m reading ancient Indian texts alongside modern science. One question keeps coming up in the [15-part series](https://samarthpatil.com/blog/ancient-indian-texts) — when we date a text, are we dating the ideas, the oral tradition or the surviving manuscript?
+
+<p align="center"><a href="https://samarthpatil.com/blog/ancient-indian-scriptures-timeline"><b>Start with the timeline →</b></a></p>

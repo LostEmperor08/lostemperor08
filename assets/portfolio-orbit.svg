@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-labelledby="title">
+  <title id="title">Samarth Patil — REVA University, Bengaluru</title>
+  <rect width="960" height="280" rx="18" fill="#111012"/>
+  <text x="46" y="55" fill="#F28A82" font-family="monospace" font-size="18" letter-spacing="2">REVA UNIVERSITY · BENGALURU</text>
+  <text x="40" y="150" fill="#F6EFEB" font-family="Arial, sans-serif" font-weight="700" font-size="98" letter-spacing="-5">Samarth<tspan x="40" dy="88">Patil</tspan><tspan fill="#F28A82">.</tspan></text>
+  <g transform="translate(735 140)" stroke-width="2" fill="none">
+    <circle r="109" stroke="#493A40" stroke-dasharray="3 7"/>
+    <circle r="78" stroke="#493A40"/>
+    <ellipse rx="188" ry="56" transform="rotate(25)" stroke="#916D74"/>
+    <g transform="rotate(-25)" stroke="#F28A82">
+      <ellipse rx="188" ry="56"/>
+      <circle cx="188" r="8" fill="#F28A82"/>
+      <circle cx="-188" r="6" fill="#111012"/>
+    </g>
+    <circle r="42" fill="#2A2226" stroke="#493A40"/>
+    <circle r="17" fill="#F28A82"/>
+    <circle cy="-78" r="5" fill="#F6EFEB"/>
+  </g>
+</svg>

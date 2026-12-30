@@ -12,20 +12,7 @@ I’m into <b>backend development</b>, <b>cybersecurity</b> and questions that t
 <a href="https://samarthpatil.com/contact"><b>Say hello</b></a>
 </p>
 
-<h2 align="center">✦　Two questions, two hackathons　✦</h2>
-
-<p align="center">
-<a href="https://samarthpatil.com/projects/deepfake-x"><img width="48%" src="assets/waveform.svg" alt="DEEPFAKE X case study"></a>
-<a href="https://samarthpatil.com/projects/chakravyuh-setu"><img width="48%" src="assets/transfers.svg" alt="Chakravyuh SETU case study"></a>
-</p>
-
-**01　Can a file get a clean report if the detector never ran?**
-
-That distinction shaped [DEEPFAKE X](https://github.com/LostEmperor08/xDeepFake). Our team built a shared report for images, video, audio and PDFs. The prototype checks uploads and exports JSON. Until the detectors are in place, the verdict stays *inconclusive*.
-
-**02　What happens when one suspicious transfer splits across ten wallets?**
-
-For Smart India Hackathon, our team built [Chakravyuh SETU](https://github.com/LostEmperor08/SIH26183) to follow each branch, track how much money it can account for and show reviewers the evidence behind possible exchange matches.
+<a href="https://github.com/LostEmperor08?tab=overview&amp;from=2026-01-01&amp;to=2026-12-31"><img src="assets/contributions-2026.svg" width="100%" alt="588 GitHub contributions in 2026 as of December 30. Open the live calendar."></a>
 
 <h2 align="center">✦　On my desk　✦</h2>
 

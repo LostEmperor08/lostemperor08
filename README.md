@@ -1,29 +1,27 @@
-[![Signal Archive: an illustrated field guide to Samarth Patil’s projects](assets/signal-archive.svg)](https://samarthpatil.com/)
+[![Samarth Patil — REVA University, Bengaluru](assets/portfolio-orbit.svg)](https://samarthpatil.com/)
 
-# Hi, I’m Samarth Patil
+I study Information Science and Engineering at REVA University in Bengaluru. I’m exploring **backend development** and **cybersecurity**, especially how software handles incomplete evidence. What should a report say when a check never ran? How much of a transfer can you still trace after it splits across wallets?
 
-I’m an Information Science & Engineering student at REVA University, Bengaluru. I’m learning backend development and cybersecurity by building prototypes and looking closely at what happens under the hood.
-
-[**Portfolio**](https://samarthpatil.com/) · [Field notes](https://samarthpatil.com/blog) · [LinkedIn](https://in.linkedin.com/in/samarth-raghuram-patil-835596361) · [Contact](https://samarthpatil.com/contact)
+[**Portfolio**](https://samarthpatil.com/) · [Blog](https://samarthpatil.com/blog) · [LinkedIn](https://in.linkedin.com/in/samarth-raghuram-patil-835596361) · [Contact](https://samarthpatil.com/contact)
 
 ## Selected work
 
-### 01 / DEEPFAKE X
-A hackathon team prototype that surfaces signs of suspicious edits in images, video, audio and PDFs. The goal is to show what the tool flagged, not just hand someone a score.
+### [DEEPFAKE X](https://samarthpatil.com/projects/deepfake-x)
+
+Our hackathon team built a common report for images, video, audio and PDFs. The prototype checks uploaded files and exports a JSON report. It marks the assessment as inconclusive because the media detectors are planned for a later version.
 
 [Source code](https://github.com/LostEmperor08/xDeepFake) · [Case study](https://samarthpatil.com/projects/deepfake-x)
 
-### 02 / Chakravyuh SETU
-A Smart India Hackathon team prototype that traces transfers from a reported wallet and shows possible exchange matches for a reviewer to check.
+### [Chakravyuh SETU](https://samarthpatil.com/projects/chakravyuh-setu)
+
+Our Smart India Hackathon prototype follows transfers from a reported wallet. It tracks how much each branch can account for and shows the evidence behind possible exchange matches.
 
 [Source code](https://github.com/LostEmperor08/SIH26183) · [Case study](https://samarthpatil.com/projects/chakravyuh-setu)
 
-### 03 / Signal Archive
-My portfolio, designed like a small exhibition. I use it to document projects and share experiments, including a shortest-path playground where you can watch the search step by step.
+## Writing
 
-[Source code](https://github.com/LostEmperor08/DevFolio) · [Try the playground](https://samarthpatil.com/#lab)
+I write about [technology and cybersecurity](https://samarthpatil.com/blog). In a separate series on [ancient Indian texts](https://samarthpatil.com/blog/ancient-indian-texts), I explore how those texts read alongside modern science. [Start with the timeline](https://samarthpatil.com/blog/ancient-indian-scriptures-timeline).
 
-## On the workbench
+## Tools and study
 
-**Building with:** Python, FastAPI, TypeScript, Next.js and Git.  
-**Learning more about:** C, data structures, Linux and networking.
+I work with Python, FastAPI, TypeScript, Next.js and Git. I’m studying C, data structures, Linux and networking.
